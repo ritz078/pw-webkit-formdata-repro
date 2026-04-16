@@ -1,0 +1,7 @@
+{
+  "name": "pw-webkit-formdata-repro",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.58.0"
+  }
+}
